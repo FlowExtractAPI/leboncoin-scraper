@@ -107,13 +107,13 @@ You pay per ad saved to the dataset. **No start fee**  runs that return nothing 
 
 | Plan | Per 1,000 ads | With `fetchAdDetails` |
 |---|---|---|
-| Free | $1.00 | $3.25 |
-| Bronze | $0.80 | $1.55 |
-| Silver | $0.70 | $1.35 |
-| Gold | $0.60 | $1.15 |
+| Free | $1.00 | $4.00 |
+| Bronze | $0.80 | $2.30 |
+| Silver | $0.70 | $1.70 |
+| Gold | $0.60 | $1.50 |
 
 **Cost examples (Bronze):** 100 ads  $0.08 · 1,000 ads  $0.80 · 10,000 ads  $8.00
-With descriptions: 1,000 ads  $1.55
+With descriptions: 1,000 ads  $2.30
 
 > 💡 Tip: set `maxResults` to 10 for a first run to check your search URL returns what you expect, then raise it.
 
