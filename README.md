@@ -105,15 +105,17 @@ add-on**.
 
 You pay per ad saved to the dataset. **No start fee**  runs that return nothing cost nothing.
 
-| Plan | Per 1,000 ads | With `fetchAdDetails` |
-|---|---|---|
-| Free | $1.00 | $4.00 |
-| Bronze | $0.80 | $2.30 |
-| Silver | $0.70 | $1.70 |
-| Gold | $0.60 | $1.50 |
+| Event | Free | Starter | Scale | Business |
+|---|---|---|---|---|
+| **Ad data extraction** | $1.00 / 1,000 | $0.80 / 1,000 | $0.70 / 1,000 | $0.60 / 1,000 |
+| **Full ad description (add-on)** | $3.00 / 1,000 | $1.50 / 1,000 | $1.00 / 1,000 | $0.90 / 1,000 |
+| Platform usage | Free | Free | Free | Free |
 
-**Cost examples (Bronze):** 100 ads  $0.08 · 1,000 ads  $0.80 · 10,000 ads  $8.00
-With descriptions: 1,000 ads  $2.30
+The add-on applies **only** when `fetchAdDetails` is enabled, and only to ads whose description
+was successfully retrieved. It is charged **in addition to** ad data extraction, so on Starter
+1,000 ads with descriptions is $0.80 + $1.50 = $2.30.
+
+**Cost examples (Starter):** 100 ads  $0.08 · 1,000 ads  $0.80 · 10,000 ads  $8.00
 
 > 💡 Tip: set `maxResults` to 10 for a first run to check your search URL returns what you expect, then raise it.
 
